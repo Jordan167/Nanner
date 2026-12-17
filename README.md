@@ -33,4 +33,10 @@ Step 4 (May be optional): Adjust the Settings workspace
 - Choose More Actions, then Configure Special Window Settings.
 - Find the Size property. If it is not listed, click Add Property and select it.
 - Change the width and height until the window fits between the widgets to your liking.
-- Click Apply, then enjoy using our product.
+- Click Apply.
+
+Step 5 (Optional):
+- Add some personal customization to your own desktop with built in live wallpapers, customizable names for workspaces, adding or subtracting workspaces, custom pointers, icons, widgets, window animations, and much more with the help of KDE Plasma.
+
+Step 6 (Required):
+- Enjoy using our product Nanner.
